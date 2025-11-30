@@ -1,0 +1,155 @@
+/* Global Style */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", system-ui, sans-serif;
+  background: #f4f7fa;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+/* Layout */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.2rem;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #0f172a;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+/* CARD UI */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Labels + Form Elements */
+label {
+  font-size: 0.9rem;
+  margin-top: 1rem;
+  font-weight: 500;
+  display: block;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border-radius: 8px;
+  border: 1.8px solid #cdd4e1;
+  background: #fff;
+  font-size: 0.95rem;
+  transition: border-color 0.25s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Button Style */
+button {
+  margin-top: 1rem;
+  padding: 0.65rem 1.25rem;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  background: #2563eb;
+  color: #ffffff;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* Navbar */
+header {
+  background: #ffffff;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+header nav a {
+  color: #1e293b;
+}
+
+header nav a:hover {
+  color: #2563eb;
+}
+
+/* Search Input */
+.search-box {
+  max-width: 350px;
+  width: 100%;
+  margin: 1.2rem 0;
+}
+
+.search-box input {
+  border-radius: 10px;
+}
+
+/* Grid Layout for Cards */
+.grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* List Style for Reviews */
+ul {
+  list-style: none;
+}
+
+ul li {
+  background: #ffffff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 0.8rem;
+}
+
+/* Links */
+a {
+  color: inherit;
+  transition: 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.8;
+}
